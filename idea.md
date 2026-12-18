@@ -1,0 +1,6 @@
+Problem: Seniors and family caregivers need to track medications, emergency contacts, appointments, passwords, and benefits on paper, but standard forms use 8-10 pt print that is unreadable for people with vision loss, and patient portals require accounts and tech skills many seniors don't have. Real example: a 78-year-old with macular degeneration cannot read her pharmacy's medication list, so she takes her blood pressure pill twice and skips her diabetes pill.
+Who: Seniors 65+ with vision impairment and their family caregivers, especially people who are not comfortable with patient portals or apps.
+Today: They cope by squinting at tiny print, asking children or nurses to read forms aloud, skipping paperwork, or missing doses — which causes medication errors and ER visits.
+Alternatives: 1) Pharmacy-issued medication lists — free but 8-10 pt print, not fillable at home, and cramped for multiple medications. 2) Patient portal apps — digital but require email accounts, passwords, small on-screen text, and tech confidence many seniors lack.
+Why this wins: Large print (18 pt body, 24 pt headings), fillable at home on paper, no account or email needed, prints on standard letter paper, credit to Asdale Dynamics, LLC.
+VERDICT: BUILD

@@ -1,0 +1,15 @@
+{
+  "name": "free-senior-printables-kit",
+  "version": "1.0.0",
+  "description": "Free large-print printable kit for seniors and caregivers: medication list, emergency contacts, appointment tracker, password log, benefits checklist. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build/kit.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
